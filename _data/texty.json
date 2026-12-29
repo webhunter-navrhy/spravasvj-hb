@@ -1,10 +1,10 @@
 {
  "hero": {
-  "stitek": "Od 1. ledna 2027 · Vysočina",
-  "h1": "Správa vašeho domu bez starostí",
-  "uvod": "Jsme malý tým lidí, které baví dělat věci poctivě a srozumitelně. \n\nNeslibujeme zázraky přes noc, raději otevřeně říkáme, co umíme, co ne a jaký výsledek dává reálný smysl. Každý projekt bereme osobně – jako něco, pod co se chceme bez rozpaku podepsat. \nZakládáme si na tom, že spolu mluvíme normálně, bez zbytečných frází a odborných zkratek. \n\nVěříme, že dobrá spolupráce stojí na důvěře, jasné domluvě a ochotě říct věci na rovinu. \nKdyž něco nefunguje, nevymlouváme se, ale hledáme lepší řešení. Naší ambicí není být největší, ale být ti, na které je spoleh. \nRaději pracujeme s menším počtem klientů a věnujeme jim plnou pozornost, než abychom dělali kompromisy na úkor kvality. Každý krok se snažíme vysvětlit tak, aby dával smysl a přinášel konkrétní hodnotu. \n\nKompletní správa a účetnictví pro společenství vlastníků jednotek. Hospodaříme transparentně a hlídáme termíny, aby vlastníci věděli, na čem jsou.",
-  "tlacitko": "Napsat nám",
-  "tlacitko2": "Co zajišťujeme"
+  "stitek": "Havlíčkův Brod a Vysočina",
+  "h1": "Účetnictví a správa SVJ na Vysočině",
+  "uvod": "Jsem Zdeňka Šantrůčková z Havlíčkova Brodu. Pomáhám SVJ s účetnictvím, vyúčtováním a každodenní agendou — osobně, srozumitelně a za jasnou cenu 150 Kč za bytovou jednotku měsíčně. Nic víc.\n\nJmenuji se Zdeňka Šantrůčková a účetnictví pro SVJ se věnuji 3 roky. Tuhle práci dělám ráda a záleží mi na tom, aby výbor i vlastníci vždy věděli, jak na tom jejich dům finančně je. U mě nejste číslo v seznamu velké firmy — jednáte přímo se mnou.",
+  "tlacitko": "Napsat mi",
+  "tlacitko2": "Co zajišťuji"
  },
  "sluzby": {
   "nadpis": "Co pro váš dům zajistíme",
@@ -33,9 +33,9 @@
   ]
  },
  "kontakt": {
-  "nadpis": "Ozvěte se nám",
-  "text": "Napište, o jaký dům jde a co potřebujete vyřešit. Ozveme se vám s dalším postupem.",
-  "oblast_nadpis": "Působíme pro celou Českou republiku",
-  "oblast_text": "Jsme z Havlíčkova Brodu a správu zajišťujeme pro všechny kraje v České republice."
+  "nadpis": "Napište mi",
+  "text": "Napište mi, o jaký dům jde. Ozvu se vám co nejdříve a vše probereme nezávazně.",
+  "oblast_nadpis": "Působím v Havlíčkově Brodě a po celé Vysočině.",
+  "oblast_text": "Jsem z Havlíčkova Brodu a správu zajišťuji po celé Vysočině."
  }
 }
